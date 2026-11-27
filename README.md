@@ -21,28 +21,24 @@ TP_2/: Contiene el desarrollo, análisis y código correspondiente al trabajo pr
 
 ## Integrantes del Grupo(Correo de Contacto):
 
-Sebastián Perez (psebastian10101010@gmail.com)
+Franco, Venesia
 
-Franco Venesia (francovenesia@gmail.com)
-
-Joaquín Welschen (joaquinwelschen@gmail.com)
-
-Iñaki Cruz Elizondo Rios (etios74@gmail.com)
+Iñaki Cruz, Elizondo Rios
 
 ---
 
 ## Configuración del entorno virtual
 
-Este proyecto requiere **Python 3.12.10** y las librerías listadas en `requirements.txt`.
+Este proyecto requiere **Python 3.11.9** y las librerías listadas en `requirements.txt`.
 
-### 1. Verificar instalación de Python 3.12.10
+### 1. Verificar instalación de Python 3.11.9
 Comprobar la versión instalada:
 
 ```
 python --version
 ```
 
-[Descargar Python 3.12.10](https://www.python.org/downloads/release/python-31210/)
+[Descargar Python 3.11.9](https://www.python.org/downloads/release/python-3119/)
 
 ### 2. Crear entorno virtual
 
@@ -82,3 +78,4 @@ Para confirmar que todo está instalado correctamente:
 pip list
 ```
 
+## Configuración del contenedor Docker
