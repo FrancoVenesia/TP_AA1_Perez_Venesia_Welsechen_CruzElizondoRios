@@ -11,7 +11,8 @@ TP_AA1_Apellido1_Apellido2_Apellido3_Apellido4/
 ├── TP_1/
 │   └── TP-regresion-AA1.ipynb
 └── TP_2/
-│    └── TP-clasificacion-AA1.ipynb
+│    ├── TP-clasificacion-AA1.ipynb
+│    └── docker/
 └── requirements.txt
 ```
 
@@ -79,3 +80,12 @@ pip list
 ```
 
 ## Configuración del contenedor Docker
+
+La inferencia del TP 2 (punto 9) está en `TP_2/docker`. Desde esa carpeta, con Docker en ejecución:
+
+```
+docker build -t lluvia-inferencia .
+docker run -it --rm --name lluvia-inferencia-container -v "${PWD}/files:/files" lluvia-inferencia
+```
+
+El contenedor lee `files/input.csv` y escribe `files/output.csv`. Las instrucciones completas (formato de la entrada y de la salida, comandos para CMD y Linux/macOS) están en [TP_2/docker/readme.md](TP_2/docker/readme.md).

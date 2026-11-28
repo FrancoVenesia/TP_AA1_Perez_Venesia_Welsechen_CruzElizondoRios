@@ -2,3 +2,4 @@ venv/
 .venv_py311/
 TP_2/*.pkl
 logs.log
+TP_2/docker/files/output.csv
