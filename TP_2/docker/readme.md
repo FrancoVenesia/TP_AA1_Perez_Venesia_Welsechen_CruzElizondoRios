@@ -38,6 +38,7 @@ Date,Location,MinTemp,MaxTemp,Rainfall,Evaporation,Sunshine,WindGustDir,WindGust
 - Las mediciones pueden venir vacías: se imputan igual que en el notebook.
 - Otras columnas que tenga el archivo (por ejemplo `Unnamed: 0`) se ignoran.
 
+
 ## 3. Ejecutar el contenedor
 
 La carpeta `files` se monta en `/files` dentro del contenedor.
